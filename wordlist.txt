@@ -1,0 +1,38 @@
+Wordlist for ASPNET~1
+
+aspnet_client
+aspnet_temp
+aspnet_web
+aspnetfiles
+aspnetresources
+aspnetcache
+aspnetdb
+aspnetapp
+
+Wordlist for DEVCLO~1
+
+devcloud
+devconsole
+devclient
+devclosed
+devcluster
+devclock
+devclover
+devclone
+devclothing
+
+
+Wordlist for DEFAUL~1
+
+
+default
+defaultsite
+defaultweb
+defaultwebsite
+defaultwebroot
+defaultpage
+defaultfiles
+defaultapp
+defaultapppool
+defaultconfig
+defaultcontent
